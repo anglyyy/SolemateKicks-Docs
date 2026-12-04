@@ -1,0 +1,47 @@
+PASS Cashier signs in through LoginForm
+PASS main-cashier exposes the expected role controls
+PASS sales-cashier exposes the expected role controls
+PASS SalesForm filters every visible catalog row to Nike
+PASS SalesForm restores all eligible products
+PASS RequisitionForm filters every visible catalog row to Nike
+PASS RequisitionForm restores all eligible products
+PASS Manager signs in through LoginForm
+PASS InventoryForm filters every visible catalog row to Nike
+PASS InventoryForm restores all eligible products
+PASS inventory-manager exposes the expected role controls
+PASS delivery-manager exposes the expected role controls
+PASS Head signs in through LoginForm
+PASS main-head exposes the expected role controls
+PASS purchasing-head exposes the expected role controls
+PASS inventory-head exposes the expected role controls
+PASS each demo password hash upgrades after login
+PASS incorrect password rejected
+PASS fresh demo stock and brand catalog
+PASS cashier cannot see the manager's request
+PASS mixed Head review recorded
+PASS cashier cannot reserve
+PASS second reserve adds zero pairs
+PASS shortage PR contains only two approved pairs
+PASS sale cannot consume reserved pairs
+PASS Manager cannot approve the budget
+PASS Manager cannot change supplier price
+PASS Manager cannot send purchase order
+PASS Head cannot receive a delivery
+PASS partial receipt credits one and leaves one outstanding
+PASS second receipt completes delivery and both RR records exist
+PASS Head cannot release to branch
+PASS release issues nine pairs and closes the request
+PASS second release refused
+PASS each counter sale reduces stock and records a movement
+PASS Cashier sees own sale and cannot see Manager sale
+PASS requester notices recorded
+PASS close-short preserves accepted receipt and opens line-linked replacement PR for two
+PASS Main filters populated request rows to Pending
+PASS Main filters populated request rows to Approved
+PASS Main filters populated request rows to Rejected
+PASS Main filters populated request rows to Cancelled
+PASS Main filters populated request rows to Closed
+EVIDENCE request=REQ-20261205-0001 PR=PR-20261205-0001 delivery=DEL-20261205-0001 reports=RR-20261205-0001,RR-20261205-0002 sale=SAL-20261205-0002
+PASS second setup retains sale/request/stock/movement totals: 2/6/490/REQ-SAMPLE-0001/6
+PASS deleted temporary catalog provisions again with three demo users and no sales
+PASS incomplete temporary catalog refused in silent mode without recreation

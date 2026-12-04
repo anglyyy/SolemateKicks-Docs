@@ -1,0 +1,12 @@
+Installer SHA-256 993ff8dd389988ea901a98987a6390b38d609dc7b457ff79adb5fcb26e082294
+Host Windows 10.0.26300.0, test LocalDB 17.0.4025.3
+PASS installer 1 exited 0, registered the isolated directory and preserved the QA connection.
+PASS installer provisioned the previously absent catalog and the writable schema accepted the unique marker.
+PASS installer 2 exited 0, registered the isolated directory and preserved the QA connection.
+PASS in-place reinstall preserved the sentinel.
+PASS silent uninstall 1 exited 0 and removed its registration.
+PASS silent uninstall kept the database and sentinel.
+PASS installer 3 exited 0, registered the isolated directory and preserved the QA connection.
+PASS reinstall after uninstall reopened the preserved database and sentinel.
+PASS silent uninstall 2 exited 0 and removed its registration.
+Smoke logs and results: C:\Users\Gwen Opon\Desktop\Angelie\DBMS\SolemateKicks-App\artifacts\installer-smoke\SKInstallQA23e29aac59f2

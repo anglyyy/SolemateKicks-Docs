@@ -1,0 +1,14 @@
+BUILD SHA256 C2E9EEFA615207D40CB3FA770F89B17963B38FF52C230F38E93BDF0218AEAA3D
+DISPOSABLE INSTANCE/CATALOG SKMigQAfc57524c9316
+PASS isolated catalog starts absent
+PASS fresh setup recorded the four embedded migrations
+PASS unversioned legacy shape with the two missing dormant procedures is adopted
+PASS adoption restores both missing procedure definitions
+PASS legacy adoption preserves changed client stock
+PASS migration 4 resumes from a version-3 fixture
+PASS versioned upgrade preserves changed stock
+PASS newer database is refused without downgrading it
+PASS uninstall purge refuses a catalog without the ownership marker
+PASS explicit managed purge removes only the isolated catalog
+PASS unrelated catalog with an empty SchemaVersion and application data is refused and unchanged
+EVIDENCE C:\Users\Gwen Opon\Desktop\Angelie\DBMS\SolemateKicks-App\artifacts\verification\SKMigQAfc57524c9316\migration-results.txt
