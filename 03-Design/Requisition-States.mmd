@@ -1,0 +1,11 @@
+stateDiagram-v2
+    direction LR
+    [*] --> Pending: Create request
+    Pending --> Pending: Requester revises pending request
+    Pending --> Approved: Head approves one or more lines
+    Pending --> Rejected: Head rejects all lines
+    Rejected --> Pending: Requester revises and resubmits
+    Pending --> Cancelled: Requester cancels
+    Rejected --> Cancelled: Requester cancels
+    Approved --> Approved: Partial release with approved pairs outstanding
+    Approved --> Closed: All approved pairs issued

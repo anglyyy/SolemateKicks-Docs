@@ -1,0 +1,9 @@
+flowchart LR
+    setup["Inno Setup under the interactive user"] -->|"setup-db"| boot["DatabaseProvisioner"]
+    ui["WinForms and current application role"] --> svc["Module services"]
+    svc --> ctx["SolemateDataContext"]
+    ctx --> sql["LocalDB stored procedures and triggers"]
+    sql --> data["Domain tables"]
+    exe["Interactive startup"] --> boot
+    boot -->|"ADO.NET and embedded migrations"| version["SchemaVersion and domain definitions"]
+    boot -->|"on success"| ui
