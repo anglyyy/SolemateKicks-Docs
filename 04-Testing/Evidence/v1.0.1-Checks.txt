@@ -80,3 +80,6 @@ EVIDENCE request=REQ-20261205-0001 PR=PR-20261205-0001 delivery=DEL-20261205-000
 PASS second setup retains sale/request/stock/movement totals: 2/6/490/REQ-SAMPLE-0001/6
 PASS deleted temporary catalog provisions again with three demo users and no sales
 PASS incomplete temporary catalog skipped without recreation
+
+Unavailable LocalDB dialog (development regression)
+PASS The actual setup dialog displays a reinstall instruction and the path to setup.log for an unavailable LocalDB instance.
