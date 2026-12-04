@@ -1,0 +1,82 @@
+Create-only provisioning
+BUILD SHA256 9042B40FC1CF3F53D9D22D84A7986C0EB6E343795579E89AF2208ED3FDAF5CE3
+PASS disposable target starts absent
+PASS two concurrent first-run processes both succeed and publish four scripts exactly once
+PASS three demo logins seeded
+PASS brands and products seeded
+PASS all four business modules installed
+PASS edited product stock preserved
+PASS existing procedure implementation preserved
+PASS partial and older schema is left untouched
+PASS newer schema version is left untouched
+PASS offline existing catalog is skipped without opening it
+PASS unrelated catalog gains no tables and retains its sentinel
+PASS unavailable named instance returns failure and appends reinstall guidance to setup.log
+
+Interrupted initialization and retry
+PASS injected failure in script 02 returned setup failure
+PASS the requested catalog remained absent
+PASS the staging transaction rolled back all schema tables
+PASS the unmodified release retry created the requested catalog with four version rows
+
+Installer lifecycle
+Installer SHA-256 08604c7e2d7f234ea3467e18a6d04419031d49d68e2f246c79728d56d7c709db
+Host Windows 10.0.26300.0, test LocalDB 17.0.4025.3
+PASS installer 1 exited 0, registered the isolated directory and preserved the QA connection.
+PASS installer provisioned the previously absent catalog and the writable schema accepted the unique marker.
+PASS installer 2 exited 0, registered the isolated directory and preserved the QA connection.
+PASS in-place reinstall preserved the sentinel.
+PASS silent uninstall 1 exited 0 and removed its registration.
+PASS silent uninstall kept the database and sentinel.
+PASS installer 3 exited 0, registered the isolated directory and preserved the QA connection.
+PASS reinstall after uninstall reopened the preserved database and sentinel.
+PASS silent uninstall 2 exited 0 and removed its registration.
+
+WinForms workflow
+PASS Cashier signs in through LoginForm
+PASS main-cashier exposes the expected role controls
+PASS sales-cashier exposes the expected role controls
+PASS SalesForm filters every visible catalog row to Nike
+PASS SalesForm restores all eligible products
+PASS RequisitionForm filters every visible catalog row to Nike
+PASS RequisitionForm restores all eligible products
+PASS Manager signs in through LoginForm
+PASS InventoryForm filters every visible catalog row to Nike
+PASS InventoryForm restores all eligible products
+PASS inventory-manager exposes the expected role controls
+PASS delivery-manager exposes the expected role controls
+PASS Head signs in through LoginForm
+PASS main-head exposes the expected role controls
+PASS purchasing-head exposes the expected role controls
+PASS inventory-head exposes the expected role controls
+PASS each demo password hash upgrades after login
+PASS incorrect password rejected
+PASS fresh demo stock and brand catalog
+PASS cashier cannot see the manager's request
+PASS mixed Head review recorded
+PASS cashier cannot reserve
+PASS second reserve adds zero pairs
+PASS shortage PR contains only two approved pairs
+PASS sale cannot consume reserved pairs
+PASS Manager cannot approve the budget
+PASS Manager cannot change supplier price
+PASS Manager cannot send purchase order
+PASS Head cannot receive a delivery
+PASS partial receipt credits one and leaves one outstanding
+PASS second receipt completes delivery and both RR records exist
+PASS Head cannot release to branch
+PASS release issues nine pairs and closes the request
+PASS second release refused
+PASS each counter sale reduces stock and records a movement
+PASS Cashier sees own sale and cannot see Manager sale
+PASS requester notices recorded
+PASS close-short preserves accepted receipt and opens line-linked replacement PR for two
+PASS Main filters populated request rows to Pending
+PASS Main filters populated request rows to Approved
+PASS Main filters populated request rows to Rejected
+PASS Main filters populated request rows to Cancelled
+PASS Main filters populated request rows to Closed
+EVIDENCE request=REQ-20261205-0001 PR=PR-20261205-0001 delivery=DEL-20261205-0001 reports=RR-20261205-0001,RR-20261205-0002 sale=SAL-20261205-0002
+PASS second setup retains sale/request/stock/movement totals: 2/6/490/REQ-SAMPLE-0001/6
+PASS deleted temporary catalog provisions again with three demo users and no sales
+PASS incomplete temporary catalog skipped without recreation

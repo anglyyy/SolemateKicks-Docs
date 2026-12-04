@@ -1,7 +1,7 @@
 # User acceptance and handover
 **PENDING SIGNATURE**
 
-Client: Lou Ann Villacorta Famador · Position: Owner · Release / SHA-256 __________ · UAT date __________  
+Client: Client A · Position: Owner · Release / SHA-256 __________ · UAT date __________  
 Assessor __________ · Windows edition / profile __________ · Synthetic test database __________
 
 | Client test | Expected result | Observed result and evidence | Accept / issue |

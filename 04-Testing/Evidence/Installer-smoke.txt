@@ -9,4 +9,4 @@ PASS silent uninstall kept the database and sentinel.
 PASS installer 3 exited 0, registered the isolated directory and preserved the QA connection.
 PASS reinstall after uninstall reopened the preserved database and sentinel.
 PASS silent uninstall 2 exited 0 and removed its registration.
-Smoke logs and results: C:\Users\Gwen Opon\Desktop\Angelie\DBMS\SolemateKicks-App\artifacts\installer-smoke\SKInstallQA23e29aac59f2
+Smoke logs and results: [verification workspace]/SolemateKicks-App\artifacts\installer-smoke\SKInstallQA23e29aac59f2

@@ -12,7 +12,7 @@ The [case register](Test-Cases.md) is the QA member's execution sheet. Engineeri
 | Authentication / role permissions | | | | | |
 | Requisition / inventory / sales | | | | | |
 | Procurement / delivery / release | | | | | |
-| Install / repair / uninstall / reinstall | | | | | |
+| Install / existing-catalog skip / uninstall / reinstall | | | | | |
 | Accessibility / performance / recovery | | | | | |
 
 | Issue | Case | Actual vs expected | Impact | Owner | Fix / retest evidence |

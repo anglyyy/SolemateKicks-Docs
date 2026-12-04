@@ -15,7 +15,7 @@ See the [responsibility matrix](RACI.md), [risk register](Risk-Register.md), [me
 | Task | Accountable role | Evidence for the team to verify |
 |---|---|---|
 | 1 Clean source import | Project Lead | Git tree, separate solution/project and four root SQL resources |
-| 2 Provisioning and data preservation | Project Lead | Fresh, second-run, partial schema and upgrade checks |
+| 2 Provisioning and data preservation | Project Lead | Fresh creation, concurrent starts and existing-schema retention checks |
 | 3 Installer and prerequisites | Project Lead | Single installer, digest, normal-user and offline VM runs |
 | 4 SRS, diagrams, agreements and manual | QA/Documentation Specialist | Evidence links, printable forms, true sign-offs, test register |
 | 4 Screen references and walkthrough | Frontend/UI Developer | Real Windows forms and per-role controls checked by student |

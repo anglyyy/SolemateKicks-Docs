@@ -1,8 +1,8 @@
 # Phase 0 file inventory
 
-The input on disk was an expanded source tree. Paths below begin inside `Solemate-Clone/Solemate-Clone/`. Each row describes an individual supplied file. SHA-256 values fingerprint the bytes before repository cleanup.
+The input on disk was an expanded source tree. Paths below begin inside the private prototype directory. Each row describes an individual supplied file. SHA-256 values fingerprint the bytes before repository cleanup.
 
-The solution subtree contains 80 files. Its solution selects the nested project, which lists 30 C# compilation inputs. The sibling `.archify/` directory contributes 11 additional files, including an unrelated explainer ZIP. The separate analysis PDF in the workspace is 732,984 bytes and has SHA-256 `6EF13EAE9AFF31D6B3FD43C6E89BA4C12BE25F4A9D04263CF94900646C44EECB`.
+The solution subtree contains 80 files. Its solution selects the nested project, which lists 30 C# compilation inputs. The sibling `.archify/` directory contributes 11 additional files, including an unrelated explainer ZIP. The private source analysis is held separately.
 
 | Supplied path | Role in the prototype | Bytes | SHA-256 |
 |---|---|---:|---|

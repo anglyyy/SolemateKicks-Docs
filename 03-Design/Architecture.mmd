@@ -5,5 +5,5 @@ flowchart LR
     ctx --> sql["LocalDB stored procedures and triggers"]
     sql --> data["Domain tables"]
     exe["Interactive startup"] --> boot
-    boot -->|"ADO.NET and embedded migrations"| version["SchemaVersion and domain definitions"]
+    boot -->|"New catalog: four scripts"| version["New schema and seeds"]
     boot -->|"on success"| ui

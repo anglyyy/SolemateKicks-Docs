@@ -1,12 +1,12 @@
-# Track A · Solemate client profile and scope
+# Track A · Client A profile and scope
 **PENDING SIGNATURE** · Requirements discussion draft · PC 316
 
 | Item | Record and source |
 |---|---|
-| Client named in the team's current brief | Lou Ann Villacorta Famador |
-| Business | Solemate, a physical shoe retailer. The supplied *Solemate System Analysis* §1 describes its founding in 2022 and social-media presence. |
-| Contact person, position and authority to sign | Lou Ann Villacorta Famador, Owner (confirmed by the team). Preferred contact and signing method [TO CONFIRM WITH CLIENT]. |
-| Name reconciliation | The earlier analysis names Gwyneth Villacorta as owner. The team subsequently identified Lou Ann Villacorta Famador as owner. Current submission documents follow that correction. The earlier PDF remains a historical source. |
+| Client alias | Client A |
+| Business | Shoe retailer with a physical store and social-media presence. |
+| Representative | Owner of Client A. The Project Lead arranges signing privately. |
+| Privacy | Submission copies use Client A. Signed originals and contact details belong in restricted evidence storage. |
 | Team | Cabag, Chelsey Mae · Mante, Joanah Loraine · Opon, Angelie. Opon is Project Lead, Cabag is Frontend/UI Developer and Mante is QA/Documentation Specialist. Student IDs await team entry. |
 | Evidence | Physical PDF pp2–4, Figure 1 p5, proposed process pp6–10. This summary records information the team supplied through its analysis. Interview date, location, exact words and attendee list [TO CONFIRM WITH CLIENT]. |
 

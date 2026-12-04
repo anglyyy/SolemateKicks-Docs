@@ -1,4 +1,4 @@
-# Test-case register · v1.0.0
+# Test-case register · v1.0.1
 
 QA executes each case on synthetic data. Record Pass, Fail or Blocked in the result column, attach a restricted evidence reference and date, and record the build and Windows image in the [test report](Test-Report.md). These blank fields are reserved for the QA member. Automated engineering observations are recorded separately.
 
@@ -48,14 +48,14 @@ QA executes each case on synthetic data. Record Pass, Fail or Blocked in the res
 | TC-042 | FR-017 | As Manager add a synthetic SKU, then edit nonstock details. As Cashier inspect controls. | Manager change persists; Cashier has read-only inventory access. | | |
 | TC-043 | FR-017 | Adjust free stock with a reason. Attempt removal below reserved or beyond on-hand. | Valid adjustment has movement and reason; invalid adjustment is refused. | | |
 | TC-044 | FR-018 | Clean supported x64 Windows VM without SQL Server or VS. Use normal-user launch and authorize prerequisite install. | Single installer reaches Login; user performs no SQL or instance creation. | | |
-| TC-045 | FR-018 | On VM with supported LocalDB already installed and no catalog, launch setup. | DB is created under launching identity. Four migrations and expected schema available. | | |
+| TC-045 | FR-018 | On a VM with supported LocalDB installed and no catalog, start the app. | Login appears. The four embedded scripts provide demo accounts, brands, products and procedures. | | |
 | TC-046 | FR-018 | Run silent setup twice on complete DB with saved business references. | Exit 0 both times. Record counts, hash-upgraded accounts and references preserved. | | |
-| TC-047 | FR-018 | In a disposable profile delete only its test catalog using the supported maintenance process, then relaunch. | Fresh catalog provisions with correct demo records. | | |
-| TC-048 | FR-018 | Present a deliberately partial sandbox DB with a sentinel row. Decline repair and also run silent setup. | Human-readable message, silent nonzero, sentinel preserved. Repair requires an explicit decision. | | |
-| TC-049 | FR-018 | Use snapshot to test confirmed repair and a separate future-version case. | Confirmed repair affects only the named disposable catalog. Future unsupported schema is refused and preserved. | | |
+| TC-047 | FR-018 | Restore a snapshot with LocalDB installed and no catalog. Launch the app from its shortcut. | A fresh catalog provisions under the launching account and the three demo accounts can sign in. | | |
+| TC-048 | FR-018 | Prepare a disposable partial catalog with a sentinel row. Run silent setup, then start the app. | Silent setup exits 0. No tables or procedures are created. The sentinel is preserved. Login requires a compatible schema. | | |
+| TC-049 | FR-018 | Use a disposable catalog with an unrelated table and a higher version marker. Run setup twice. | Both checks skip the catalog. The table definition, marker and original rows stay identical. | | |
 | TC-050 | FR-018 | Take clean VM offline and install as standard user; test both accepted and denied elevation. Repeat under a different Windows profile. | Supported offline prerequisites work; denial yields clear failure. DB identity and per-profile behavior documented. | | |
-| TC-051 | FR-019 | Uninstall with the default Keep choice, reinstall under same Windows user. | Business references and stock persist, shortcuts and uninstall entry correct. | | |
-| TC-052 | FR-019 | On disposable profile select Delete on uninstall. Separately run silent uninstall. | Explicit delete affects only that managed DB. Silent default retains data. | | |
-| TC-053 | FR-019 | Induce a recoverable connection failure and perform an administrator backup and test restore to a separate catalog. | Useful log under user's profile, no raw stack trace in setup UI, restored sample reference readable. | | |
+| TC-051 | FR-019 | Uninstall, then reinstall under the same profile with an existing sale and requisition. | Both business references and stock persist. Application registration matches installation state. | | |
+| TC-052 | FR-019 | Uninstall silently on a disposable profile with a saved request. Reinstall and sign in. | The database, request and stock survive. Uninstall removes the application. | | |
+| TC-053 | FR-019 | Start the app on a lab image lacking LocalDB. Separately, restore a test backup on a machine with the engine. | Startup directs the operator to reinstall using the installer. setup.log records the failure. A separate restore preserves a sampled reference. | | |
 | TC-054 | FR-020 | Cashier and Manager each post free-stock sale, then compare recent sales lists. | Cashier sees only own rows and line details; authorized supervisors see both. | | |
 | TC-055 | FR-020 | Attempt to complete a sale as Head and view recent transactions. | Posting unavailable or refused; authorized history remains readable. | | |

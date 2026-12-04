@@ -1,7 +1,7 @@
 # Requirements sign-off
 **PENDING SIGNATURE**
 
-Client: Lou Ann Villacorta Famador · Position: Owner · SRS version / commit: __________  
+Client: Client A · Position: Owner · SRS version / commit: __________  
 Reviewed SRS FR-001–FR-020, role permissions, acceptance scenarios, current design and exclusions.
 
 | Matter for explicit review | Client decision / qualification |

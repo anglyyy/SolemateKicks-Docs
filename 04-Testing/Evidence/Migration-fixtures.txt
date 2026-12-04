@@ -11,4 +11,4 @@ PASS newer database is refused without downgrading it
 PASS uninstall purge refuses a catalog without the ownership marker
 PASS explicit managed purge removes only the isolated catalog
 PASS unrelated catalog with an empty SchemaVersion and application data is refused and unchanged
-EVIDENCE C:\Users\Gwen Opon\Desktop\Angelie\DBMS\SolemateKicks-App\artifacts\verification\SKMigQAfc57524c9316\migration-results.txt
+EVIDENCE [verification workspace]/SolemateKicks-App\artifacts\verification\SKMigQAfc57524c9316\migration-results.txt

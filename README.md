@@ -2,7 +2,7 @@
 
 Cebu Technological University – College of Computer, Information and Communications Technology · PC 316 · Prof. Bell Campanilla · Section [TEAM TO COMPLETE].
 
-**Track A.** Solemate is the client business. The team identifies its owner as **Lou Ann Villacorta Famador**. This Windows Forms project tracks stock requests, reservation, shortage purchasing, inspection, central release and counter sales. **Client agreements and UAT are PENDING SIGNATURE.** No signed copy is included.
+**Track A.** Client A is the real-world shoe retail client. This Windows Forms project tracks stock requests, reservation, shortage purchasing, inspection, central release and counter sales. **Client agreements and UAT are PENDING SIGNATURE.** No signed copy is included.
 
 | Student | Formal team role | Module responsibility reported by the team | Student ID |
 |---|---|---|---|
@@ -24,6 +24,6 @@ Cebu Technological University – College of Computer, Information and Communica
 | 06-Project-Management | [Roles and contribution register](06-Project-Management/Team-and-Contributions.md), [build and deployment](06-Project-Management/Deployment.md) |
 | Baseline documents in the root | [Phase 0 audit](AUDIT.md), [original file inventory](FILE-INVENTORY.md), [analysis-to-prototype matrix](TRACEABILITY.md). These dated documents describe the delivered prototype before hardening. |
 
-The team's existing development branch is separate from the two submission repositories. Intended submission destinations are [SolemateKicks-App](https://github.com/raineexxx/SolemateKicks-App) and [SolemateKicks-Docs](https://github.com/raineexxx/SolemateKicks-Docs). The link to a destination is not evidence of publication. [Original development branch](https://github.com/raineexxx/Solemate/tree/plan/quotations-and-module-split)
+Intended submission repositories: [SolemateKicks-App](https://github.com/raineexxx/SolemateKicks-App) and [SolemateKicks-Docs](https://github.com/raineexxx/SolemateKicks-Docs). Publish the anonymized snapshots using the [deployment guide](06-Project-Management/Deployment.md). Use the [first-run test](04-Testing/Create-Only-Setup.md) for v1.0.1.
 
 Use synthetic records for grading and keep scans, emails, backups and client contact details in restricted evidence storage. Record evidence identifiers in the forms.

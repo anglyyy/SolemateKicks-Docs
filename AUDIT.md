@@ -1,8 +1,8 @@
-# Solemate • Phase 0 engineering audit
+# Solemate Kicks • Phase 0 engineering audit
 
 **Cebu Technological University – College of Computer, Information and Communications Technology**
 
-PC 316 · Prof. Bell Campanilla · Track A, real-world client Solemate
+PC 316 · Prof. Bell Campanilla · Track A, real-world client Client A
 
 Cabag, Chelsey Mae · Mante, Joanah Loraine · Opon, Angelie
 
@@ -14,11 +14,11 @@ Audited 4 December 2026, Asia/Manila. Team role assignments and client sign-off 
 
 ## Sources and scope
 
-The workspace contains the 10-page *Solemate System Analysis* PDF and an expanded `Solemate-Clone/Solemate-Clone/` directory. The original source ZIP was absent. The ZIP under `.archify/` contains an explainer. The inventory covers 80 files under the solution and all 11 auxiliary files in that expanded directory. Physical PDF page 1 is the cover (printed folio 0). Figures 1–3 were reviewed alongside the text. The client interview, meeting dates, agreement, signatures and deployment topology have no independent confirmation in this audit.
+The workspace contains the 10-page *Client A system analysis* PDF and an expanded `[private prototype]/` directory. The original source ZIP was absent. The ZIP under `.archify/` contains an explainer. The inventory covers 80 files under the solution and all 11 auxiliary files in that expanded directory. Physical PDF page 1 is the cover (printed folio 0). Figures 1–3 were reviewed alongside the text. The client interview, meeting dates, agreement, signatures and deployment topology have no independent confirmation in this audit.
 
 The PDF §1 and §4 identify three client requirements. Sales must update stock immediately, users must be able to track requests, and product records must be organized by brand. The proposed procurement/issuance workflow, optional recommendations and course deployment requirements have separate origins. The matrix preserves them. The prototype's seeded people, suppliers, prices and credit terms are demonstration data.
 
-**Source path key.** `SolemateKicksDB.slnx` sits in `Solemate-Clone/Solemate-Clone/SolemateKicksDB/`. Unless marked “outer”, code references start in its child `SolemateKicksDB/`. SQL prefixes `01`, `02`, `03` and `04` refer to `Database/01_Requisition.sql`, `02_Inventory.sql`, `03_Purchasing.sql` and `04_Delivery.sql`. Numbers after the filenames identify source lines.
+**Source path key.** `SolemateKicksDB.slnx` sits in `[private prototype]/SolemateKicksDB/`. Unless marked “outer”, code references start in its child `SolemateKicksDB/`. SQL prefixes `01`, `02`, `03` and `04` refer to `Database/01_Requisition.sql`, `02_Inventory.sql`, `03_Purchasing.sql` and `04_Delivery.sql`. Numbers after the filenames identify source lines.
 
 ## Release build
 
@@ -32,7 +32,7 @@ The PDF §1 and §4 identify three client requirements. Sales must update stock 
 
 ## Database checks actually executed
 
-Two fresh, uniquely named SQL Server 2025 LocalDB instances (17.0.4025.3) ran the scripts through a Windows-integrated SqlClient connection. Each instance started with no Solemate catalog. The harness split standalone `GO` lines and changed only the physical data/log placement in the `CREATE DATABASE` batch to unique temp files. The source files were read unchanged. Each run used its own catalog and both audit instances were removed. No test targeted the user's automatic `MSSQLLocalDB` instance.
+Two fresh, uniquely named SQL Server 2025 LocalDB instances (17.0.4025.3) ran the scripts through a Windows-integrated SqlClient connection. Each instance started with no application catalog. The harness split standalone `GO` lines and changed only the physical data/log placement in the `CREATE DATABASE` batch to unique temp files. The source files were read unchanged. Each run used its own catalog and both audit instances were removed. No test targeted the user's automatic `MSSQLLocalDB` instance.
 
 | Script | Nonempty batches | Failed | Result on a fresh catalog |
 |---|---:|---:|---|
@@ -132,10 +132,10 @@ The three names on the cover are the full team. **Project Lead** — [team membe
 From the workspace root in PowerShell, use the MSBuild installed with Visual Studio and the 4.7.2 targeting pack. This builds to a new temp directory and leaves the source checkout untouched.
 
 ```powershell
-$solution = (Resolve-Path 'Solemate-Clone/Solemate-Clone/SolemateKicksDB/SolemateKicksDB.slnx').Path
+$solution = (Resolve-Path '[private prototype]/SolemateKicksDB/SolemateKicksDB.slnx').Path
 $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio/Installer/vswhere.exe'
 $msbuild = & $vswhere -latest -products '*' -requires Microsoft.Component.MSBuild -find 'MSBuild\Current\Bin\MSBuild.exe' | Select-Object -First 1
-$auditBuild = Join-Path ([IO.Path]::GetTempPath()) ('Solemate-Phase0-' + [guid]::NewGuid().ToString('N'))
+$auditBuild = Join-Path ([IO.Path]::GetTempPath()) ('Project-Phase0-' + [guid]::NewGuid().ToString('N'))
 & $msbuild $solution /nologo /nr:false /t:Build /p:Configuration=Release "/p:OutDir=$auditBuild/out/" "/p:IntermediateOutputPath=$auditBuild/obj/" "/p:BaseIntermediateOutputPath=$auditBuild/obj/" /p:UseSharedCompilation=false /v:normal
 if ($LASTEXITCODE -ne 0) { throw "MSBuild failed with exit code $LASTEXITCODE" }
 Get-FileHash -Algorithm SHA256 -LiteralPath "$auditBuild/out/SolemateKicksDB.exe"
@@ -144,9 +144,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "$auditBuild/out/SolemateKicksDB.exe
 Inspect the root commit's changed paths and full unified patch from the same workspace. The commit adds only documentation, so the patch contains the full text of each new file.
 
 ```powershell
-git -C Solemate-Docs log -1 --oneline
-git -C Solemate-Docs show --root --stat HEAD
-git -C Solemate-Docs show --root --format= --no-ext-diff HEAD
+git -C SolemateKicks-Docs log -1 --oneline
+git -C SolemateKicks-Docs show --root --stat HEAD
+git -C SolemateKicks-Docs show --root --format= --no-ext-diff HEAD
 ```
 
 ## Decisions requested before Phase 1

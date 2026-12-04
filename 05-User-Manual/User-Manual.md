@@ -1,10 +1,10 @@
 # Solemate Kicks · operator handbook
 
-**Audience.** The Cashier raises requests and rings up sales. The Manager maintains stock, receives, reserves and releases. The Head reviews requisitions and authorizes purchases. Use one Windows profile for one local catalog. Signing out of Solemate switches application roles while keeping the same stock. A different Windows profile ordinarily sees a separate LocalDB. [Microsoft LocalDB reference](https://learn.microsoft.com/sql/database-engine/configure-windows/sql-server-express-localdb)
+**Audience.** The Cashier raises requests and rings up sales. The Manager maintains stock, receives, reserves and releases. The Head reviews requisitions and authorizes purchases. Use one Windows profile for one local catalog. Signing out of the app switches application roles while keeping the same stock. A different Windows profile ordinarily sees a separate LocalDB. [Microsoft LocalDB reference](https://learn.microsoft.com/sql/database-engine/configure-windows/sql-server-express-localdb)
 
 ## Install and sign in
 
-1. Obtain `SolemateKicks-Setup-v1.0.0.exe` from the team's App release. Compare its SHA-256 with the release checksum. From PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SolemateKicks-Setup-v1.0.0.exe'`.
+1. Obtain `SolemateKicks-Setup-v1.0.1.exe` from the team's verified distribution or published App release. Compare its SHA-256 with the release checksum. From PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SolemateKicks-Setup-v1.0.1.exe'`.
 2. Open the installer normally from the Windows account that will use Solemate Kicks. Accept the machine prerequisite elevation prompt if presented. Use the suggested application folder and choose a desktop shortcut if wanted.
 3. Let **Setting up database** finish. The application creates its own database. A first launch under a different supported Windows profile provisions that user's data. SQL Server Management Studio and Visual Studio are unnecessary for an operator.
 4. Start **Solemate Kicks** from Start. Enter the demonstration credentials below on a training database. Actual customer identities and deployment credentials are separate from the demo accounts.
@@ -56,14 +56,14 @@ Under **Purchase Orders**, select the PO and **Send PO to Supplier**. Inspect th
 
 | Symptom | Operator action |
 |---|---|
-| Prerequisite missing or Windows requests elevation | Start the original installer normally and ask the PC administrator to approve the prerequisite installer. Keep the same Windows profile for Solemate. If a restart is requested, restart and rerun setup. |
-| Database setup or connection fails | Record the readable error and time. Open `%LocalAppData%\SolemateKicks\logs\`. Give the relevant log to authorized support. Check the Windows account, remaining disk space, LocalDB installation and configured instance. |
-| Partial database / repair offered | Exit and contact the project lead if there is any business data. Repair recreates the affected catalog and loses its data. Use it only after verifying a backup and confirming the exact catalog and Windows profile. |
+| Prerequisite missing or Windows requests elevation | Start the original installer normally and ask the PC administrator to approve the prerequisite installer. Keep the same Windows profile for the app. If a restart is requested, restart and rerun setup. |
+| Database setup or connection fails | Record the readable error and time. Open `%LocalAppData%\SolemateKicks\setup.log`. Give the relevant log to authorized support. Check the Windows account, remaining disk space, LocalDB installation and configured instance. |
+| A pre-existing catalog cannot sign in | Setup skips every existing catalog. Preserve the data and contact the Project Lead to verify schema compatibility or test a backup in a separate catalog. |
 | Signed in but expected records are missing | Check Windows identity first, then the application role, filter and connected catalog. A Cashier's list is scoped. Press Refresh. |
 | Forgot password | Contact the authorized team administrator. This version provides no self-service reset. Keep the database and use an approved recovery process. Never recreate the catalog to recover one login. |
-| Reinstall or upgrade | Back up the database, keep the same Windows account and catalog, and keep data if uninstalling. Verify an existing request or sale reference afterward. |
+| Reinstall or upgrade | Back up the database, keep the same Windows account and catalog, before uninstalling. Uninstall retains data. Verify an existing request or sale reference afterward. |
 | Stock looks sufficient but sale is refused | Some pairs may be reserved for another request. Check free stock and refresh the Sales catalog. Try a permitted lower quantity. |
 
 **Administrator backup.** Sign into the Windows profile that owns the catalog. In SQL Server Management Studio connect to `(LocalDB)\MSSQLLocalDB` with Windows authentication. Right-click `SolemateKicksDB` → **Tasks → Back Up**. Choose **Full**, **Copy-only** and a writable, timestamped `.bak` destination. Store a protected copy off-device. Test restoration to a separate catalog and separate data/log paths, then check a known REQ and sale reference. Never overwrite a live catalog during a validation restore. Backup is an administrator maintenance task, separate from installation. [Microsoft copy-only backups](https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/copy-only-backups-sql-server)
 
-**Uninstall.** Close the application. In Windows **Installed apps**, select Solemate Kicks and choose Uninstall. Keep data when returning later or handing the workstation back to its operator. Select deletion only after verifying ownership, backup and the exact scope of deletion. Never delete another Windows user's files. *Screenshot slot 6 — actual retention prompt on the disposable VM.*
+**Uninstall.** Close the app. In Windows **Installed apps**, select Solemate Kicks and choose Uninstall. Application removal preserves the catalog. After reinstalling under the same Windows profile, sign in and check a saved reference.

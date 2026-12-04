@@ -2,7 +2,7 @@
 
 [Audit, build results and scope decisions](AUDIT.md) · [Baseline file inventory](FILE-INVENTORY.md)
 
-References use physical pages in *Solemate System Analysis* (cover = p1). Yes means a reachable screen, service or process supports the step. Partial identifies a behavioral or evidence gap. No means the requested behavior has no application implementation. External actions and retained scope exclusions are identified separately. The TC IDs below are proposed acceptance scenarios. Executed evidence is explicitly marked “DB” and covers only the observations in AUDIT.md. No screen or client acceptance test was executed.
+References use physical pages in *Client A system analysis* (cover = p1). Yes means a reachable screen, service or process supports the step. Partial identifies a behavioral or evidence gap. No means the requested behavior has no application implementation. External actions and retained scope exclusions are identified separately. The TC IDs below are proposed acceptance scenarios. Executed evidence is explicitly marked “DB” and covers only the observations in AUDIT.md. No screen or client acceptance test was executed.
 
 ## Client requirements
 
