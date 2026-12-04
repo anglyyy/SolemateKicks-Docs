@@ -1,0 +1,12 @@
+# Risk register
+
+| Risk and trigger | Consequence | Owner | Preventive measure or response | Evidence to close |
+|---|---|---|---|---|
+| One Windows user provisions the catalog and another expects to see the same stock. | Separate inventories can be mistaken for stock loss. | Project Lead | Confirm the deployment model with Lou Ann. Demonstrate role switching under a single Windows profile. Obtain separate approval for a shared SQL Express deployment. | Approved configuration and second-profile test |
+| The target PC lacks LocalDB or permission for machine prerequisites. | Installation cannot finish. | Project Lead | Use the offline installer under the operator account. Arrange administrator credentials for the Microsoft prerequisite prompt. | Clean VM installation and normal-user login |
+| A partial or newer catalog is encountered during setup. | Stock history could be lost through an intentional recreation. | Project Lead | Keep the catalog, collect the log and verify a restore to another catalog before considering repair. | Backup/restore record and retention test |
+| A short delivery is received in several shipments. | Overcredit or duplicate replacement requests. | QA/Documentation Specialist | Test receipt quantities, open balance, close-short and repeated actions with the same PO. | QA case references and balance comparison |
+| PDF role and issuance-slip expectations differ from the implemented handoff. | Owner may decline acceptance of that handoff. | Frontend/UI Developer | Walk through Manager release and the three roles. Record the owner's decision on the requirements form. | Signed requirements or agreed change |
+| An open Inventory view displays an earlier balance. | A staff member may read stale information. | Frontend/UI Developer | Demonstrate Refresh and sales-side availability checks using two app sessions on the same catalog. | TC-003 evidence |
+| Release assets or repositories are inaccessible to the assessor. | A working local installer cannot be graded from GitHub. | Project Lead | Confirm remote owner permissions, publish matching checksum and test assessor access. | Real release URL and downloaded digest |
+| Approval evidence is missing or shared publicly. | Track A cannot be substantiated or private data could be disclosed. | QA/Documentation Specialist | Use pending templates, obtain genuine sign-offs and store signed originals with restricted access. | Signature register linked to authorized evidence |
