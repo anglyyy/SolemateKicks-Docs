@@ -1,0 +1,25 @@
+flowchart LR
+  cashier["Cashier"]
+  mgr["Manager"]
+  head["Head"]
+  subgraph app["Solemate desktop application"]
+    view(["View status, stock and notifications"])
+    request(["Submit, revise or cancel own requisition"])
+    sell(["Complete a counter sale"])
+    review(["Approve or reject request lines"])
+    budget(["Approve or hold a PR, select and dispatch a PO"])
+    supplier(["Maintain suppliers and quotes"])
+    fulfillment(["Adjust, receive, reserve and release stock"])
+  end
+  cashier --- view
+  mgr --- view
+  head --- view
+  cashier --- request
+  mgr --- request
+  cashier --- sell
+  mgr --- sell
+  head --- review
+  head --- budget
+  head --- supplier
+  mgr --- supplier
+  mgr --- fulfillment

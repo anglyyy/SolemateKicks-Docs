@@ -1,0 +1,26 @@
+flowchart TB
+  req["Branch submits referenced Pending requisition"] --> head{"Head approves?"}
+  head -->|"No"| reject["Reject and notify requester"]
+  reject -->|"Revise"| req
+  reject -->|"Cancel"| stop(["Request cancelled"])
+  head -->|"Yes"| check{"Sufficient usable unreserved stock?"}
+  check -->|"Yes"| reserve["Reserve requested pairs"]
+  check -->|"No"| shortage["Reserve available pairs and raise shortage-only PR"]
+  shortage --> budget{"Owner or Head approves budget?"}
+  budget -->|"No"| hold["Notify branch and hold or revise"]
+  hold -->|"Revise"| req
+  budget -->|"Yes"| quote["Obtain and compare supplier quotations"]
+  quote --> po["Prepare approved PO and send to selected supplier"]
+  po --> inspect["Supplier delivers and Manager inspects against PO"]
+  inspect --> ok{"Acceptable quantities?"}
+  ok -->|"No"| issue["Log discrepancy and request correction"]
+  issue --> inspect
+  ok -->|"Yes"| rr["Create receiving report and add accepted stock"]
+  rr --> owed{"Outstanding quantity?"}
+  owed -->|"Yes"| follow["Follow up remaining items"]
+  follow --> inspect
+  owed -->|"No"| alloc["Allocate accepted pairs to approved request"]
+  alloc --> slip["Prepare issuance slip"]
+  reserve --> slip
+  slip --> sign["Issue to branch and obtain signed acknowledgment"]
+  sign --> close["Deduct issued stock and close request"]

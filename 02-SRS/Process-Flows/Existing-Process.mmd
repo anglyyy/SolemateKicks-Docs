@@ -1,0 +1,15 @@
+flowchart TB
+  depleted["Cashier notices a stock-out"] --> msg["Message the owner via Messenger"]
+  msg --> approve{"Head approves?"}
+  approve -->|"No"| stop(["Request ends"])
+  approve -->|"Yes"| prices["Owner phones suppliers and compares prices"]
+  prices --> order["Choose lowest price, place phone order and pay supplier"]
+  order --> ship["Supplier ships stock from the UK or Vietnam"]
+  ship --> inspect["Manager checks quantity and condition"]
+  inspect --> acceptable{"Complete and correct?"}
+  acceptable -->|"No"| back["Return goods to supplier"]
+  back --> ship
+  acceptable -->|"Yes"| distribute["Manager sorts and delivers to each branch"]
+  distribute --> received["Cashier records receipt in notebook and sends photo via Messenger"]
+  received --> log["Manager records distributed items and quantities"]
+  log --> count["Manually count and monitor stock"]

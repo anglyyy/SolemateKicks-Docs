@@ -1,0 +1,9 @@
+flowchart LR
+  staff["Cashier, Manager or Head"]
+  supplier["Supplier via staff"]
+  app(["0 · Solemate desktop system"])
+  staff -->|"Credentials, request lines, review and sale details"| app
+  staff -->|"Budget, quotation, inspection and release entries"| app
+  app -->|"Access decision, stock, statuses and notifications"| staff
+  supplier -->|"Prices and shipment details entered by staff"| app
+  app -->|"PO and follow-up documents delivered by staff"| supplier

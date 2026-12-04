@@ -1,0 +1,26 @@
+flowchart TB
+  start(["Cashier or Manager creates request"]) --> pending["Assign reference and Pending status"]
+  pending --> review["Head reviews lines and records decisions"]
+  review --> any{"Any approved lines?"}
+  any -->|"No"| rejected["Requester sees Rejected"]
+  rejected -->|"Revise"| pending
+  rejected -->|"Cancel"| cancelled(["Cancelled"])
+  any -->|"Yes"| reserve["Reserve available approved quantities"]
+  reserve --> short{"Approved pairs still short?"}
+  short -->|"No"| release["Manager releases reserved pairs"]
+  short -->|"Yes"| pr["Create shortage purchase requisition"]
+  pr --> budget{"Head approves budget?"}
+  budget -->|"Hold"| held["Record hold and notify branch"]
+  held -->|"Reconsider"| budget
+  budget -->|"Approve"| order["Compare supplier quotes, create PO, dispatch"]
+  order --> inspect["Manager records accepted, rejected and outstanding quantities"]
+  inspect --> update["Add accepted stock and allocate against linked request"]
+  update --> rem{"Delivery still outstanding?"}
+  rem -->|"Follow up"| inspect
+  rem -->|"Closed short"| pr
+  rem -->|"Fulfilled"| release
+  release --> issued{"All approved quantities issued?"}
+  issued -->|"No"| ongoing["Keep header Approved and fulfil outstanding pairs"]
+  ongoing --> reserve
+  issued -->|"Yes"| closed(["Close requisition and retain stock movements"])
+  reserve -.->|"Partial handover of reserved pairs"| release

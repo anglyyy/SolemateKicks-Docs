@@ -1,0 +1,45 @@
+flowchart LR
+  staff["Staff by role"]
+  supplier["Supplier via staff"]
+  login(["1 · Authenticate"])
+  req(["2 · Review and reserve"])
+  pur(["3 · Compare and purchase"])
+  receive(["4 · Inspect and release"])
+  sale(["5 · Record counter sale"])
+  lookup(["6 · Read status and notifications"])
+  users[("AppUsers")]
+  stock[("Brands, products and stock movements")]
+  requests[("Requisitions and request lines")]
+  orders[("Suppliers, prices, PRs and orders")]
+  deliveries[("Deliveries, reports, issues and follow-ups")]
+  sales[("Sales and sale items")]
+  notices[("Notifications and reads")]
+  staff -->|"Credentials"| login
+  users -->|"Account, role and password verifier"| login
+  login -->|"Access decision"| staff
+  staff -->|"Request and Head decision"| req
+  req <-->|"Request and line decisions"| requests
+  req <-->|"Availability and reservations"| stock
+  req -->|"Unfilled quantity"| orders
+  req -->|"Decision notices"| notices
+  staff -->|"Budget and supplier selection"| pur
+  supplier -->|"Prices entered by staff"| pur
+  pur <-->|"Budget decision, supplier prices and PO"| orders
+  pur -->|"PO document through staff"| supplier
+  pur -->|"Expected delivery"| deliveries
+  supplier -->|"Shipment details entered by staff"| receive
+  staff -->|"Inspection and release entries"| receive
+  receive <-->|"Receipt, discrepancy and follow-up"| deliveries
+  receive -->|"Follow-up document through staff"| supplier
+  receive -->|"Accepted and issued stock"| stock
+  receive -->|"Issued quantities and closure"| requests
+  staff -->|"Counter-sale details"| sale
+  sale -->|"Sale record"| sales
+  sale -->|"Stock deduction and movement"| stock
+  sale -->|"Threshold-crossing notice"| notices
+  receive -->|"Stock and delivery notices"| notices
+  pur -->|"Purchasing notices"| notices
+  stock -->|"Stock balance"| lookup
+  requests -->|"Request status"| lookup
+  notices <-->|"Messages and read markers"| lookup
+  lookup -->|"Balances, statuses and notices"| staff
