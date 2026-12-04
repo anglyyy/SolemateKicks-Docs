@@ -4,35 +4,35 @@ Release source locators for the SRS and technical review. Paths refer to the rep
 
 | SQL object | Source location |
 |---|---|
-| `dbo.Brands` | `Database/01_Requisition.sql:4` |
-| `dbo.Products` | `Database/01_Requisition.sql:11` |
-| `dbo.AppUsers` | `Database/01_Requisition.sql:28` |
-| `dbo.Requisitions` | `Database/01_Requisition.sql:39` |
-| `dbo.RequisitionItems` | `Database/01_Requisition.sql:60` |
-| `dbo.Notifications` | `Database/01_Requisition.sql:76` |
-| `dbo.NotificationReads` | `Database/01_Requisition.sql:86` |
-| `dbo.trg_Requisitions_Notify` | `Database/01_Requisition.sql:218` |
-| `dbo.usp_ApproveRequisition` | `Database/01_Requisition.sql:251` |
-| `dbo.usp_Authenticate` | `Database/01_Requisition.sql:310` |
-| `dbo.usp_CancelRequisition` | `Database/01_Requisition.sql:324` |
-| `dbo.usp_CreateRequisition` | `Database/01_Requisition.sql:350` |
-| `dbo.usp_GetBrands` | `Database/01_Requisition.sql:409` |
-| `dbo.usp_GetCatalog` | `Database/01_Requisition.sql:416` |
-| `dbo.usp_GetPendingCount` | `Database/01_Requisition.sql:437` |
-| `dbo.usp_GetRejectedCount` | `Database/01_Requisition.sql:445` |
-| `dbo.usp_GetRequisitionHeader` | `Database/01_Requisition.sql:457` |
-| `dbo.usp_GetRequisitionLines` | `Database/01_Requisition.sql:465` |
-| `dbo.usp_GetRequisitions` | `Database/01_Requisition.sql:487` |
-| `dbo.usp_GetReviewLines` | `Database/01_Requisition.sql:523` |
-| `dbo.usp_GetRevisionLines` | `Database/01_Requisition.sql:544` |
-| `dbo.usp_GetUserForLogin` | `Database/01_Requisition.sql:563` |
-| `dbo.usp_NotCountUnread` | `Database/01_Requisition.sql:573` |
-| `dbo.usp_NotGetMine` | `Database/01_Requisition.sql:585` |
-| `dbo.usp_NotMarkAllRead` | `Database/01_Requisition.sql:599` |
-| `dbo.usp_RejectRequisition` | `Database/01_Requisition.sql:613` |
-| `dbo.usp_ReviewRequisition` | `Database/01_Requisition.sql:648` |
-| `dbo.usp_ReviseRequisition` | `Database/01_Requisition.sql:755` |
-| `dbo.usp_SetPasswordHash` | `Database/01_Requisition.sql:812` |
+| `dbo.Brands` | `Database/01_Requisition.sql:13` |
+| `dbo.Products` | `Database/01_Requisition.sql:20` |
+| `dbo.AppUsers` | `Database/01_Requisition.sql:37` |
+| `dbo.Requisitions` | `Database/01_Requisition.sql:48` |
+| `dbo.RequisitionItems` | `Database/01_Requisition.sql:69` |
+| `dbo.Notifications` | `Database/01_Requisition.sql:85` |
+| `dbo.NotificationReads` | `Database/01_Requisition.sql:95` |
+| `dbo.trg_Requisitions_Notify` | `Database/01_Requisition.sql:227` |
+| `dbo.usp_ApproveRequisition` | `Database/01_Requisition.sql:260` |
+| `dbo.usp_Authenticate` | `Database/01_Requisition.sql:319` |
+| `dbo.usp_CancelRequisition` | `Database/01_Requisition.sql:333` |
+| `dbo.usp_CreateRequisition` | `Database/01_Requisition.sql:359` |
+| `dbo.usp_GetBrands` | `Database/01_Requisition.sql:418` |
+| `dbo.usp_GetCatalog` | `Database/01_Requisition.sql:425` |
+| `dbo.usp_GetPendingCount` | `Database/01_Requisition.sql:446` |
+| `dbo.usp_GetRejectedCount` | `Database/01_Requisition.sql:454` |
+| `dbo.usp_GetRequisitionHeader` | `Database/01_Requisition.sql:466` |
+| `dbo.usp_GetRequisitionLines` | `Database/01_Requisition.sql:474` |
+| `dbo.usp_GetRequisitions` | `Database/01_Requisition.sql:496` |
+| `dbo.usp_GetReviewLines` | `Database/01_Requisition.sql:532` |
+| `dbo.usp_GetRevisionLines` | `Database/01_Requisition.sql:553` |
+| `dbo.usp_GetUserForLogin` | `Database/01_Requisition.sql:572` |
+| `dbo.usp_NotCountUnread` | `Database/01_Requisition.sql:582` |
+| `dbo.usp_NotGetMine` | `Database/01_Requisition.sql:594` |
+| `dbo.usp_NotMarkAllRead` | `Database/01_Requisition.sql:608` |
+| `dbo.usp_RejectRequisition` | `Database/01_Requisition.sql:622` |
+| `dbo.usp_ReviewRequisition` | `Database/01_Requisition.sql:657` |
+| `dbo.usp_ReviseRequisition` | `Database/01_Requisition.sql:764` |
+| `dbo.usp_SetPasswordHash` | `Database/01_Requisition.sql:821` |
 | `dbo.StockMovements` | `Database/02_Inventory.sql:4` |
 | `dbo.Sales` | `Database/02_Inventory.sql:17` |
 | `dbo.SaleItems` | `Database/02_Inventory.sql:30` |
@@ -120,7 +120,7 @@ Release source locators for the SRS and technical review. Paths refer to the rep
 | UI, service or startup type | Source location |
 |---|---|
 | `AppLog` | `src/SolemateKicksDB/AppLog.cs:7` |
-| `DatabaseProvisioner` | `src/SolemateKicksDB/DatabaseProvisioner.cs:24` |
+| `DatabaseProvisioner` | `src/SolemateKicksDB/DatabaseProvisioner.cs:13` |
 | `DatabaseSetupForm` | `src/SolemateKicksDB/DatabaseSetupForm.cs:9` |
 | `DeliveryRow` | `src/SolemateKicksDB/Deliverservice.cs:12` |
 | `DeliveryItemRow` | `src/SolemateKicksDB/Deliverservice.cs:37` |
