@@ -4,7 +4,7 @@ Each entry describes one physical SQL Server table. A nullable field permits an 
 
 ## Brands
 
-Brand lookup. [Database/01_Requisition.sql:13](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L13)
+Brand lookup. [Database/01_Requisition.sql:13](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L13)
 
 Primary key: BrandId.
 
@@ -15,7 +15,7 @@ Primary key: BrandId.
 
 ## Products
 
-One sellable shoe SKU and size, with on-hand and reserved pairs. [Database/01_Requisition.sql:20](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L20)
+One sellable shoe SKU and size, with on-hand and reserved pairs. [Database/01_Requisition.sql:20](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L20)
 
 Primary key: ProductId.
 
@@ -37,7 +37,7 @@ Additional indexes: `IX_Products_Brand (BrandId)`.
 
 ## AppUsers
 
-Application identity, branch and login role. [Database/01_Requisition.sql:37](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L37)
+Application identity, branch and login role. [Database/01_Requisition.sql:37](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L37)
 
 Primary key: UserId.
 
@@ -54,7 +54,7 @@ SQL checks: `([Role] IN (N'Cashier', N'Head', N'Manager'))`.
 
 ## Requisitions
 
-Branch request header and Head review outcome. [Database/01_Requisition.sql:48](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L48)
+Branch request header and Head review outcome. [Database/01_Requisition.sql:48](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L48)
 
 Primary key: RequisitionId.
 
@@ -78,7 +78,7 @@ Additional indexes: `IX_Requisitions_Status ([Status])`, `IX_Requisitions_Reques
 
 ## RequisitionItems
 
-Requested product with line decision, reservation and issue totals. [Database/01_Requisition.sql:69](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L69)
+Requested product with line decision, reservation and issue totals. [Database/01_Requisition.sql:69](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L69)
 
 Primary key: ItemId.
 
@@ -99,7 +99,7 @@ Additional indexes: `IX_Items_Req (RequisitionId)`.
 
 ## Notifications
 
-Message addressed to a role or individual. [Database/01_Requisition.sql:85](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L85)
+Message addressed to a role or individual. [Database/01_Requisition.sql:85](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L85)
 
 Primary key: NotificationId.
 
@@ -113,7 +113,7 @@ Primary key: NotificationId.
 
 ## NotificationReads
 
-Per-user read marker for a notification. [Database/01_Requisition.sql:95](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L95)
+Per-user read marker for a notification. [Database/01_Requisition.sql:95](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/01_Requisition.sql#L95)
 
 Primary key: NotificationId, UserId.
 
@@ -124,7 +124,7 @@ Primary key: NotificationId, UserId.
 
 ## StockMovements
 
-Signed stock change, resulting balance and actor. [Database/02_Inventory.sql:4](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/02_Inventory.sql#L4)
+Signed stock change, resulting balance and actor. [Database/02_Inventory.sql:4](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/02_Inventory.sql#L4)
 
 Primary key: MovementId.
 
@@ -140,7 +140,7 @@ Primary key: MovementId.
 
 ## Sales
 
-Counter sale header, cashier and transaction total. [Database/02_Inventory.sql:17](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/02_Inventory.sql#L17)
+Counter sale header, cashier and transaction total. [Database/02_Inventory.sql:17](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/02_Inventory.sql#L17)
 
 Primary key: SaleId.
 
@@ -156,7 +156,7 @@ Primary key: SaleId.
 
 ## SaleItems
 
-Quantity and sale-time price. [Database/02_Inventory.sql:30](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/02_Inventory.sql#L30)
+Quantity and sale-time price. [Database/02_Inventory.sql:30](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/02_Inventory.sql#L30)
 
 Primary key: ItemId.
 
@@ -172,7 +172,7 @@ SQL checks: `(Quantity >= 1)`.
 
 ## Suppliers
 
-Supplier directory, contacts and optional commercial terms. [Database/03_Purchasing.sql:4](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L4)
+Supplier directory, contacts and optional commercial terms. [Database/03_Purchasing.sql:4](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L4)
 
 Primary key: SupplierId.
 
@@ -192,7 +192,7 @@ Primary key: SupplierId.
 
 ## SupplierPrices
 
-Current unit-cost quotation for one supplier and product. [Database/03_Purchasing.sql:21](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L21)
+Current unit-cost quotation for one supplier and product. [Database/03_Purchasing.sql:21](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L21)
 
 Primary key: SupplierId, ProductId.
 
@@ -208,7 +208,7 @@ SQL checks: `(UnitCost > 0)`.
 
 ## PurchaseRequisitions
 
-Shortage purchase request linked to the stock requisition. [Database/03_Purchasing.sql:33](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L33)
+Shortage purchase request linked to the stock requisition. [Database/03_Purchasing.sql:33](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L33)
 
 Primary key: PrId.
 
@@ -227,7 +227,7 @@ SQL checks: `([Status] IN (N'Pending', N'Approved', N'Held', N'Ordered', N'Cance
 
 ## PurchaseRequisitionItems
 
-Requested, available and short quantities when the PR was created. [Database/03_Purchasing.sql:48](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L48)
+Requested, available and short quantities when the PR was created. [Database/03_Purchasing.sql:48](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L48)
 
 Primary key: Id.
 
@@ -245,7 +245,7 @@ SQL checks: `(ShortQty >= 1)`.
 
 ## PurchaseOrders
 
-Supplier order, dispatch and receipt state. [Database/03_Purchasing.sql:61](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L61)
+Supplier order, dispatch and receipt state. [Database/03_Purchasing.sql:61](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L61)
 
 Primary key: PurchaseOrderId.
 
@@ -273,7 +273,7 @@ SQL checks: `([Status] IN (N'PendingApproval', N'Approved', N'Rejected', N'Order
 
 ## PurchaseOrderItems
 
-Ordered product, quantity and cost. [Database/03_Purchasing.sql:85](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L85)
+Ordered product, quantity and cost. [Database/03_Purchasing.sql:85](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/03_Purchasing.sql#L85)
 
 Primary key: ItemId.
 
@@ -290,7 +290,7 @@ SQL checks: `(Quantity >= 1)`.
 
 ## Deliveries
 
-Inbound delivery, supplier and receipt status. [Database/04_Delivery.sql:5](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L5)
+Inbound delivery, supplier and receipt status. [Database/04_Delivery.sql:5](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L5)
 
 Primary key: DeliveryId.
 
@@ -314,7 +314,7 @@ SQL checks: `([Status] IN (N'Expected', N'Partial', N'Complete', N'Short'))`.
 
 ## DeliveryItems
 
-Ordered, accepted and rejected quantities for an inbound line. [Database/04_Delivery.sql:25](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L25)
+Ordered, accepted and rejected quantities for an inbound line. [Database/04_Delivery.sql:25](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L25)
 
 Primary key: ItemId.
 
@@ -333,7 +333,7 @@ SQL checks: `(OrderedQty >= 1)`, `(AcceptedQty >= 0)`, `(RejectedQty >= 0)`.
 
 ## ReceivingReports
 
-Inspection receipt, actor and quantity totals. [Database/04_Delivery.sql:39](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L39)
+Inspection receipt, actor and quantity totals. [Database/04_Delivery.sql:39](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L39)
 
 Primary key: ReportId.
 
@@ -350,7 +350,7 @@ Primary key: ReportId.
 
 ## ReceivingReportItems
 
-Per-product inspection quantities. [Database/04_Delivery.sql:53](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L53)
+Per-product inspection quantities. [Database/04_Delivery.sql:53](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L53)
 
 Primary key: Id.
 
@@ -366,7 +366,7 @@ Primary key: Id.
 
 ## DeliveryDiscrepancies
 
-Rejected or short quantity on an inbound line. [Database/04_Delivery.sql:66](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L66)
+Rejected or short quantity on an inbound line. [Database/04_Delivery.sql:66](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L66)
 
 Primary key: DiscrepancyId.
 
@@ -386,7 +386,7 @@ SQL checks: `(DiscrepancyType IN (N'Rejected', N'Short'))`.
 
 ## DeliveryFollowUps
 
-Supplier follow-up action, sender and date. [Database/04_Delivery.sql:81](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L81)
+Supplier follow-up action, sender and date. [Database/04_Delivery.sql:81](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/Database/04_Delivery.sql#L81)
 
 Primary key: FollowUpId.
 
@@ -401,7 +401,7 @@ Primary key: FollowUpId.
 
 ## SchemaVersion
 
-Setup ledger created in a fresh catalog. The four rows record completed embedded scripts. Existing catalogs and their ledgers are skipped. [DatabaseProvisioner.cs:132](https://github.com/raineexxx/SolemateKicks-App/blob/v1.0.1/src/SolemateKicksDB/DatabaseProvisioner.cs#L132)
+Setup ledger created in a fresh catalog. The four rows record completed embedded scripts. Existing catalogs and their ledgers are skipped. [DatabaseProvisioner.cs:132](https://github.com/anglyyy/SolemateKicks-App/blob/v1.0.1/src/SolemateKicksDB/DatabaseProvisioner.cs#L132)
 
 Primary key: Version.
 

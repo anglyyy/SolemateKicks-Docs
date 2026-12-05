@@ -18,7 +18,7 @@ Use the [current setup verification sheet](../04-Testing/Create-Only-Setup.md) f
 
 ## Prepare the two anonymous repositories
 
-Use the approved, anonymous single-commit handover snapshots. Before pushing, inspect their tracked files and Git history, including tags. Previous local development history and source analysis are private. Keep identity details, signed agreements, contact information, retailer artwork and unredacted evidence out of published objects. The repository names are SolemateKicks-App and SolemateKicks-Docs. Their intended owner is raineexxx.
+Use the approved, anonymous single-commit handover snapshots. Before pushing, inspect their tracked files and Git history, including tags. Previous local development history and source analysis are private. Keep identity details, signed agreements, contact information, retailer artwork and unredacted evidence out of published objects. The repository names are SolemateKicks-App and SolemateKicks-Docs. Their intended owner is anglyyy.
 
 If no reviewed handover repositories are available, export only the tracked anonymous commit of each local repository with `git archive --format=zip -o <fresh-snapshot.zip> HEAD`. Expand each into its own empty folder, inspect the contents, and initialize a new main branch there. Configure only the authorized destination and commit the reviewed snapshot. Work with the remote owner if the destination already contains history.
 
@@ -38,14 +38,14 @@ In the anonymous App repository, push the reviewed v1.0.1 tag. The tag workflow 
 ~~~powershell
 if (-not (git tag --list v1.0.1)) { git tag -a v1.0.1 -m "Solemate Kicks v1.0.1" }
 git push origin v1.0.1
-gh release view v1.0.1 --repo raineexxx/SolemateKicks-App
+gh release view v1.0.1 --repo anglyyy/SolemateKicks-App
 ~~~
 
 For manual publication, use the reviewed local installer and its matching notes and checksum. Confirm the tag exists remotely and the workflow is disabled or unavailable. Copy approved release assets to dist in the anonymous App checkout if necessary.
 
 ~~~powershell
-gh release create v1.0.1 .\dist\SolemateKicks-Setup-v1.0.1.exe .\dist\SolemateKicks-Setup-v1.0.1.exe.sha256 --repo raineexxx/SolemateKicks-App --verify-tag --title "Solemate Kicks v1.0.1" --notes-file .\dist\Release-Notes-v1.0.1.md
-gh release view v1.0.1 --repo raineexxx/SolemateKicks-App --json url,assets
+gh release create v1.0.1 .\dist\SolemateKicks-Setup-v1.0.1.exe .\dist\SolemateKicks-Setup-v1.0.1.exe.sha256 --repo anglyyy/SolemateKicks-App --verify-tag --title "Solemate Kicks v1.0.1" --notes-file .\dist\Release-Notes-v1.0.1.md
+gh release view v1.0.1 --repo anglyyy/SolemateKicks-App --json url,assets
 ~~~
 
 Alternatively, use GitHub Releases → Draft a new release. Select the reviewed v1.0.1 tag, paste the matching release notes, attach the EXE and checksum, and publish. Download the asset using an account with instructor-level access and verify its SHA-256. Record the actual release URL.
