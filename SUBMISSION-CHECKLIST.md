@@ -11,6 +11,7 @@
 | Automatic integrated database | **Verified on the development host** | [Create-only tests and clean-VM procedure](04-Testing/Create-Only-Setup.md). All existing catalogs are skipped. |
 | Single-click installer, uninstall and reinstall | **Verified on the development host** | Three installs and two uninstalls passed on v1.0.1 with a retained test record. [Current evidence](04-Testing/Create-Only-Setup.md) |
 | GitHub Releases installer and checksum | **Published by team** | App v1.0.0 Release at anglyyy/SolemateKicks-App includes the installer and checksum reported by the team. SHA-256 `993ff8dd389988ea901a98987a6390b38d609dc7b457ff79adb5fcb26e082294`. Download verification remains to be recorded. |
+| Team and QA plans | **Templates prepared; execution open** | [Phase 6 plan](PHASE-6.md), 55 core cases plus three supplemental cases, bug template and release checklist. Student deadlines and observed results remain to be filled in. |
 | Clean machine and independent QA | **TO VERIFY** | [Test plan](04-Testing/Test-Plan.md), [case register](04-Testing/Test-Cases.md) and [blank QA report](04-Testing/Test-Report.md). The recorded workstation already had LocalDB. |
 | Exception handling, traceability and demonstration | **Implemented; happy path exercised** | Startup and silent-mode errors log under `%LocalAppData%\SolemateKicks\setup.log`. [Engineering evidence](04-Testing/Engineering-Verification.md), [SRS traceability](02-SRS/SRS.md), [five-minute demo](05-User-Manual/Demo.md). |
 

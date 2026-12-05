@@ -1,6 +1,6 @@
 # Verification plan
 
-**Accountable:** Mante, Joanah Loraine, QA/Documentation Specialist. Project Lead Opon, Angelie controls release evidence. Frontend/UI Developer Cabag, Chelsey Mae checks the real forms, role navigation and usability. The [case register](Test-Cases.md) contains 55 cases covering FR-001–FR-020. The [Excel execution sheet](Test-Cases.xlsx) uses the same cases. Keep engineering checks, independent QA and owner acceptance distinct.
+**Accountable:** Mante, Joanah Loraine, QA/Documentation Specialist. Project Lead Opon, Angelie controls release evidence. Frontend/UI Developer Cabag, Chelsey Mae checks the real forms, role navigation and usability. The [case register](Test-Cases.md) contains 55 core cases covering FR-001–FR-020. The [supplement](Test-Cases-Supplement.md) adds three release cases for upgrade and interactive uninstall. The Excel sheet currently contains the 55 core cases. The [Excel execution sheet](Test-Cases.xlsx) uses the same cases. Keep engineering checks, independent QA and owner acceptance distinct.
 
 **Fixtures.** Use a disposable Windows profile or VM snapshot and fresh demo data. Record image, privileges, LocalDB version, installer digest, tag, date, operator and whether offline. Start with NIK-01-7 at seven free pairs and a separate free SKU. Never use client stock, people or suppliers to test database-fixture or dispatch tests. Use a local draft only when checking a purchase document.
 

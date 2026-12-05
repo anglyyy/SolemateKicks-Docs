@@ -1,4 +1,4 @@
-# Test-case register · v1.0.1
+# Test-case register · v1.0.0 release
 
 QA executes each case on synthetic data. Record Pass, Fail or Blocked in the result column, attach a restricted evidence reference and date, and record the build and Windows image in the [test report](Test-Report.md). These blank fields are reserved for the QA member. Automated engineering observations are recorded separately.
 
