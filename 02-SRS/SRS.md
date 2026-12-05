@@ -1,5 +1,5 @@
 # Software requirements specification · Solemate Kicks 1.0.1
-**PENDING SIGNATURE** · PC 316 · Track A · Cebu Technological University, College of Computer, Information and Communications Technology
+**PENDING SIGNATURE** · PC 315 · Track A · Cebu Technological University, College of Computer, Information and Communications Technology
 
 ## 1. Purpose, scope and sources
 

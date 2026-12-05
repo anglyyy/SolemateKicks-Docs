@@ -35,7 +35,7 @@ Packaging, repository preparation, verification tooling and draft documents prod
 
 ## Open decisions and meeting log
 
-Formal course section and student IDs [TEAM TO COMPLETE]. Client signing method and acceptance status [TO CONFIRM WITH CLIENT]. The team must select any source license and arrange repository access for its instructor.
+Formal course section: 3B. Student IDs are listed in the README. Client signing method and acceptance status [TO CONFIRM WITH CLIENT]. The team must select any source license and arrange repository access for its instructor.
 
 | Actual meeting date | Participants | Decision or open question | Owner | Evidence |
 |---|---|---|---|---|

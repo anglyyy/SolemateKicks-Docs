@@ -1,14 +1,14 @@
 # Solemate Kicks · project documentation
 
-Cebu Technological University – College of Computer, Information and Communications Technology · PC 316 · Prof. Bell Campanilla · Section [TEAM TO COMPLETE].
+Cebu Technological University – College of Computer, Information and Communications Technology · PC 315 · Prof. Angelbert P. Maghanoy · Section 3B.
 
 **Track A.** Client A is the real-world shoe retail client. This Windows Forms project tracks stock requests, reservation, shortage purchasing, inspection, central release and counter sales. **Client agreements and UAT are PENDING SIGNATURE.** No signed copy is included.
 
 | Student | Formal team role | Module responsibility reported by the team | Student ID |
 |---|---|---|---|
-| Opon, Angelie | Project Lead | Inventory and Delivery | [TEAM TO COMPLETE] |
-| Cabag, Chelsey Mae | Frontend/UI Developer | Purchasing | [TEAM TO COMPLETE] |
-| Mante, Joanah Loraine | QA/Documentation Specialist | Requisition and Delivery | [TEAM TO COMPLETE] |
+| Opon, Angelie | Project Lead | Inventory and Delivery | 1367148 |
+| Cabag, Chelsey Mae | Frontend/UI Developer | Purchasing | 1363994 |
+| Mante, Joanah Loraine | QA/Documentation Specialist | Requisition and Delivery | 1361009 |
 
 [Grading checklist and remaining team actions](SUBMISSION-CHECKLIST.md)
 
@@ -24,6 +24,6 @@ Cebu Technological University – College of Computer, Information and Communica
 | 06-Project-Management | [Roles and contribution register](06-Project-Management/Team-and-Contributions.md), [build and deployment](06-Project-Management/Deployment.md) |
 | Baseline documents in the root | [Phase 0 audit](AUDIT.md), [original file inventory](FILE-INVENTORY.md), [analysis-to-prototype matrix](TRACEABILITY.md). These dated documents describe the delivered prototype before hardening. |
 
-Intended submission repositories [Docs repository availability to confirm]: [SolemateKicks-App](https://github.com/anglyyy/SolemateKicks-App) and [SolemateKicks-Docs](https://github.com/anglyyy/SolemateKicks-Docs). Publish the anonymized snapshots using the [deployment guide](06-Project-Management/Deployment.md). Use the [first-run test](04-Testing/Create-Only-Setup.md) for v1.0.1. The App v1.0.0 Release was published by the team at the new owner URL. Confirm the Docs repository before publishing this checkout.
+Submission repositories: [SolemateKicks-App](https://github.com/anglyyy/SolemateKicks-App) and [SolemateKicks-Docs](https://github.com/anglyyy/SolemateKicks-Docs). Publish the anonymized snapshots using the [deployment guide](06-Project-Management/Deployment.md). Use the [first-run test](04-Testing/Create-Only-Setup.md) for v1.0.1. The App v1.0.0 Release was published by the team at the new owner URL. Both repositories are published under the anglyyy account.
 
 Client A is anonymous in public documentation. Requests for requirements review and final acceptance are templates only until the client replies. Keep original correspondence and any identity mapping in restricted storage outside GitHub. See [Phase 4 records](01-Client/PHASE-4.md).

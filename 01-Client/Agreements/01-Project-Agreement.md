@@ -1,7 +1,7 @@
 # Project agreement • Solemate Kicks
 **PENDING SIGNATURE** · Track A · Draft for review
 
-**Parties.** Client A, represented by its owner, and the three students named below, for the PC 316 academic project at Cebu Technological University. Course section [TEAM TO COMPLETE].
+**Parties.** Client A, represented by its owner, and the three students named below, for the PC 315 academic project at Cebu Technological University. Course section 3B.
 
 **Purpose and deliverables.** The team will deliver a Windows Forms application, single-click installer with automatic database setup, source and documentation repositories, SRS, data model, screen designs, user manual, test plan and demonstration. The [profile and scope](../Client-Profile-and-Scope.md) and [SRS](../../02-SRS/SRS.md) specify the functionality to review. The current release uses a central stock balance and Manager release to branch. New requests or disputed requirements are recorded as changes for review.
 

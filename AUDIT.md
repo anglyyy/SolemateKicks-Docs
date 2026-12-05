@@ -2,7 +2,7 @@
 
 **Cebu Technological University – College of Computer, Information and Communications Technology**
 
-PC 316 · Prof. Bell Campanilla · Track A, real-world client Client A
+PC 315 · Prof. Angelbert P. Maghanoy · Track A, real-world client Client A
 
 Cabag, Chelsey Mae · Mante, Joanah Loraine · Opon, Angelie
 
