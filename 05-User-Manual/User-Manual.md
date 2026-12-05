@@ -4,7 +4,7 @@
 
 ## Install and sign in
 
-1. Obtain `SolemateKicks-Setup-v1.0.1.exe` from the team's verified distribution or published App release. Compare its SHA-256 with the release checksum. From PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SolemateKicks-Setup-v1.0.1.exe'`.
+1. Obtain `SolemateKicks-Setup-v1.0.0.exe` from the team's verified distribution or published App release. Compare its SHA-256 with the release checksum. From PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SolemateKicks-Setup-v1.0.0.exe'`.
 2. Open the installer normally from the Windows account that will use Solemate Kicks. Accept the machine prerequisite elevation prompt if presented. Use the suggested application folder and choose a desktop shortcut if wanted.
 3. Let **Setting up database** finish. The application creates its own database. A first launch under a different supported Windows profile provisions that user's data. SQL Server Management Studio and Visual Studio are unnecessary for an operator.
 4. Start **Solemate Kicks** from Start. Enter the demonstration credentials below on a training database. Actual customer identities and deployment credentials are separate from the demo accounts.

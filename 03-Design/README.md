@@ -9,6 +9,6 @@
 | [Wireframes](Wireframes/index.html) | Standalone browser-readable schematic for each of the 31 application forms and panels. Open the index locally to preview them. |
 | [Process models](../02-SRS/Process-Flows/README.md) | Existing and proposed workflows, context/decomposed DFDs, role use cases and release activity. |
 
-Source links target the application’s v1.0.1 tag. They activate after remote publication. The displayed paths and line numbers also work in a local checkout.
+Source links target the application’s v1.0.0 tag. They activate after remote publication. The displayed paths and line numbers also work in a local checkout.
 
 In GitHub’s file viewer, download or clone the docs and open the HTML index locally to view the wireframes. SVGs and Markdown are directly viewable in the repository.
